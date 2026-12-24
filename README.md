@@ -140,6 +140,19 @@ Run the cells in sequence.
 The detailed project report is available here:
 
 [View Project Report](Global_Stock_Market_Analysis_Portfolio_Report.pdf)
+## Project Visualizations
+
+### Stock Price Trends
+![Stock Price Trends](stock_price_trends.png)
+
+### AAPL Moving Averages
+![AAPL Moving Averages](aapl_moving_averages.png)
+
+### Monthly Returns Heatmap
+![Monthly Returns Heatmap](monthly_returns_heatmap.png)
+
+### Industry Comparison
+![Industry Comparison](industry_comparison.png)
 
 ## 🙏 Acknowledgement
 
